@@ -23,10 +23,10 @@ An important aspect of dating your versions is that you can tell Depot to load a
 
 ## Experimental versions
 
-You are free to create as many experimental versions of the block as you want. When you create a block, there is always one version from the start, and it is called `next`. This is the version Depot considers the default when you don't have any stable ones, and this is also the version which Depot can automatically stabilise.
+You are free to create as many experimental versions of the block as you want. When you create a block, there is always one version from the start, and it is called `next`. This is the version Depot considers the default when you don't have any stable ones, and this is also the version which Depot can automatically stabilize.
 
 If you want to create any more experiments, you copy the directory of the version you want to start with, rename it as you wish, and make your changes. To use this version in a prototype, go to the *page settings* and enable it there.
 
 ## Freezing versions
 
-Once you are done with experiments, and you want your `next` version to stabilise, click *Freeze next* in the Depot documentation viewer (that is, the web interface that opens when you start Depot). Your `next` is then copied and gets a date.
+Once you are done with experiments, and you want your `next` version to stabilize, click *Freeze next* in the Depot documentation viewer (that is, the web interface that opens when you start Depot). Your `next` is then copied and gets a date.
