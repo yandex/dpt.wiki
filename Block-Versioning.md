@@ -1,5 +1,3 @@
-# Block versioning
-
 Every block you use has a version. A version may be *stable* or *experimental*. Stable versions are meant to be sent to production, and by default, most designers in your team should use the stable versions of your blocks. Experimental versions are those still being tinkered on.
 
 A block may have a directory structure like this:
