@@ -17,6 +17,6 @@ The beginning of your file contains your page settings. These define which block
 
 - `title`. This is the title which will appear in the browser window head.
 - `date`. The loader will try to load block versions which were stable at the specified date. If there wasn't any block version at that date, it will load the `next` version.
-- `blocks`. This is the list of blocks to load. If you specify a version, it will override the `date` setting above.
+- `imports`. This is the list of blocks to load. If you specify a version, it will override the `date` setting above.
 
 Following the settings is the BML code of your page. To learn about BML, check out [Beast](https://github.com/kovchiy/beast). Beast is the library Depot uses for creating blocks and pages.
