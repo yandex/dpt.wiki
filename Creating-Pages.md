@@ -4,6 +4,8 @@ Pages are your prototypes. To create a page, make a new file with the `.bml.html
 ---
 title: Hotels overview
 date: 2016-02-13
+head:
+    <meta name="format-detection" content="telephone=no">
 imports:
     - hotels.Location
     - hotels.Thumb
@@ -16,6 +18,7 @@ imports:
 The beginning of your file contains your page settings. These define which blocks to load and how to name your page. The settings contain the following fields:
 
 - `title`. This is the title which will appear in the browser window head.
+- `head`. You can put your meta and script tags here.
 - `date`. The loader will try to load block versions which were stable at the specified date. If there wasn't any block version at that date, it will load the `next` version.
 - `imports`. This is the list of blocks to load. If you specify a version, it will override the `date` setting above.
 
